@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical Document Search</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Technical Document Search</h1>
+    <input id="q" type="search" placeholder="Enter keywords (e.g., docker, react hooks, http)..." aria-label="Search keywords" autocomplete="off">
+
+    <div id="mode-toggle" role="group" aria-label="Search mode">
+      <button type="button" class="mode-btn" data-mode="keyword" aria-pressed="true">Keyword</button>
+      <button type="button" class="mode-btn" data-mode="ai" aria-pressed="false">AI-assisted summary</button>
+    </div>
+
+    <nav aria-label="Filter by category">
+      <button type="button" class="source-btn" data-source="all" aria-pressed="true">All</button>
+    </nav>
+
+    <section id="ai-summary" aria-live="polite" hidden></section>
+    <ul id="results" aria-live="polite"></ul>
+
+    <section id="summary-fallback" hidden>
+      <p>No results found. Please try a different keyword.</p>
+    </section>
+  </main>
+
+  <script type="application/json" id="docs-schema">
+  [
+    {
+      "id": "guide-001",
+      "title": "Quick Start",
+      "category": "Guide",
+      "url": "https://example.com/guide/quick-start",
+      "summary": "Steps to install and run the project for the first time.",
+      "keywords": ["install", "getting started", "setup"]
+    },
+    {
+      "id": "api-001",
+      "title": "Search API",
+      "category": "API",
+      "url": "https://example.com/api/search",
+      "summary": "Parameters and return values of the search function.",
+      "keywords": ["api", "search", "query"]
+    }
+  ]
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
