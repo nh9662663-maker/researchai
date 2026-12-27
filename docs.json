@@ -1,0 +1,169 @@
+[
+  {
+    "id": 1,
+    "title": "Git Reference Manual",
+    "category": "Version Control",
+    "url": "https://git-scm.com/docs",
+    "summary": "Official reference documentation for Git commands including commit, branch, merge, rebase, stash, and repository management.",
+    "keywords": [
+      "git",
+      "version control",
+      "commit",
+      "branch",
+      "merge",
+      "rebase",
+      "cli",
+      "repo"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "MDN HTTP Overview & Guides",
+    "category": "Web Standards",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "summary": "Comprehensive guide to the HTTP protocol on MDN: headers, methods (GET, POST), status codes, CORS, and caching.",
+    "keywords": [
+      "http",
+      "https",
+      "mdn",
+      "status code",
+      "cors",
+      "header",
+      "rest api",
+      "web"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Docker Documentation",
+    "category": "DevOps",
+    "url": "https://docs.docker.com/",
+    "summary": "Documentation for building images, running containers, writing Dockerfiles, and managing multi-container applications with Docker Compose.",
+    "keywords": [
+      "docker",
+      "container",
+      "image",
+      "dockerfile",
+      "compose",
+      "devops",
+      "volume"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Python 3 Official Documentation",
+    "category": "Programming Language",
+    "url": "https://docs.python.org/3/",
+    "summary": "Official Python 3 language guide covering syntax, the standard library, virtual environments (venv), and pip.",
+    "keywords": [
+      "python",
+      "python3",
+      "stdlib",
+      "venv",
+      "pip",
+      "script",
+      "backend"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "PostgreSQL Documentation",
+    "category": "Database",
+    "url": "https://www.postgresql.org/docs/current/",
+    "summary": "Official documentation for the PostgreSQL relational database management system: SQL queries, indexing, transactions, backup, and performance tuning.",
+    "keywords": [
+      "postgresql",
+      "postgres",
+      "sql",
+      "database",
+      "index",
+      "transaction",
+      "query",
+      "rdbms"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Kubernetes Documentation",
+    "category": "DevOps",
+    "url": "https://kubernetes.io/docs/home/",
+    "summary": "Documentation for container orchestration with Kubernetes: Pods, Deployments, Services, ConfigMaps, Secrets, and kubectl.",
+    "keywords": [
+      "kubernetes",
+      "k8s",
+      "pod",
+      "deployment",
+      "service",
+      "kubectl",
+      "cluster",
+      "container"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Node.js Documentation",
+    "category": "Runtime",
+    "url": "https://nodejs.org/docs/latest/api/",
+    "summary": "Official Node.js API documentation covering fs, http, path, streams, the event loop, and asynchronous JavaScript backend development.",
+    "keywords": [
+      "nodejs",
+      "node",
+      "javascript",
+      "api",
+      "fs",
+      "stream",
+      "event loop",
+      "backend"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "React Official Docs",
+    "category": "Frontend",
+    "url": "https://react.dev/learn",
+    "summary": "Modern React documentation covering components, props, state, hooks (useState, useEffect), and building user interfaces.",
+    "keywords": [
+      "react",
+      "frontend",
+      "hooks",
+      "useState",
+      "useEffect",
+      "component",
+      "ui",
+      "javascript"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "OWASP Top 10",
+    "category": "Security",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "summary": "List of the top 10 most critical web application security risks published by OWASP, including Injection, Broken Access Control, and XSS.",
+    "keywords": [
+      "owasp",
+      "security",
+      "xss",
+      "injection",
+      "vulnerability",
+      "web",
+      "appsec"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Amazon S3 User Guide",
+    "category": "Cloud Storage",
+    "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+    "summary": "AWS guide to Amazon S3: managing buckets and objects, IAM permissions, versioning, and cloud data storage.",
+    "keywords": [
+      "aws",
+      "s3",
+      "bucket",
+      "object",
+      "cloud",
+      "storage",
+      "iam",
+      "versioning"
+    ]
+  }
+]

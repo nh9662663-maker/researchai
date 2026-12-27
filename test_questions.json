@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "query": "",
+    "purpose": "Default display when search input is empty",
+    "expected_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "expected_count": 10
+  },
+  {
+    "id": 2,
+    "query": "git",
+    "purpose": "Direct match across title, keywords, and summary",
+    "expected_ids": [1],
+    "expected_count": 1
+  },
+  {
+    "id": 3,
+    "query": "docker",
+    "purpose": "Single keyword match for DevOps/container",
+    "expected_ids": [3],
+    "expected_count": 1
+  },
+  {
+    "id": 4,
+    "query": "container",
+    "purpose": "Multiple results ranking for shared domain term",
+    "expected_ids": [3, 6],
+    "expected_count": 2
+  },
+  {
+    "id": 5,
+    "query": "backend",
+    "purpose": "Weighted ranking across keywords and summary",
+    "expected_ids": [7, 4],
+    "expected_count": 2
+  },
+  {
+    "id": 6,
+    "query": "security",
+    "purpose": "Match across category, keywords, and summary",
+    "expected_ids": [9],
+    "expected_count": 1
+  },
+  {
+    "id": 7,
+    "query": "vulnerability",
+    "purpose": "Match exclusively via keywords field",
+    "expected_ids": [9],
+    "expected_count": 1
+  },
+  {
+    "id": 8,
+    "query": "relational database",
+    "purpose": "Multi-word phrase match in summary",
+    "expected_ids": [5],
+    "expected_count": 1
+  },
+  {
+    "id": 9,
+    "query": "javascript",
+    "purpose": "Cross-category search between Runtime and Frontend",
+    "expected_ids": [7, 8],
+    "expected_count": 2
+  },
+  {
+    "id": 10,
+    "query": "web",
+    "purpose": "Multiple matches across category, keywords, and summary",
+    "expected_ids": [2, 9],
+    "expected_count": 2
+  },
+  {
+    "id": 11,
+    "query": "react hooks",
+    "purpose": "AND logic with multiple related terms",
+    "expected_ids": [8],
+    "expected_count": 1
+  },
+  {
+    "id": 12,
+    "query": "aws bucket",
+    "purpose": "Service name combined with core concept",
+    "expected_ids": [10],
+    "expected_count": 1
+  },
+  {
+    "id": 13,
+    "query": "HTTP",
+    "purpose": "Case-insensitive search and weighted ranking",
+    "expected_ids": [2, 7],
+    "expected_count": 2
+  },
+  {
+    "id": 14,
+    "query": "git python",
+    "purpose": "AND logic between two unrelated documents",
+    "expected_ids": [],
+    "expected_count": 0
+  },
+  {
+    "id": 15,
+    "query": "xyzabc123",
+    "purpose": "Non-existent keyword fallback behavior",
+    "expected_ids": [],
+    "expected_count": 0
+  }
+]
