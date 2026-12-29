@@ -8,21 +8,31 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <h1>Technical Document Search</h1>
-    <input id="q" type="search" placeholder="Enter keywords (e.g., docker, react hooks, http)..." aria-label="Search keywords" autocomplete="off">
-
+  <header class="hero">
+    <h1>Technical Document <span class="accent">Search</span></h1>
+    <div class="searchbar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Try docker, react hooks, http" aria-label="Search keywords" autocomplete="off">
+      <button type="button" id="ask-ai">Ask AI</button>
+    </div>
     <div id="mode-toggle" role="group" aria-label="Search mode">
       <button type="button" class="mode-btn" data-mode="keyword" aria-pressed="true">Keyword</button>
       <button type="button" class="mode-btn" data-mode="ai" aria-pressed="false">AI-assisted summary</button>
     </div>
+  </header>
 
+  <main>
     <nav aria-label="Filter by category">
       <button type="button" class="source-btn" data-source="all" aria-pressed="true">All</button>
     </nav>
 
     <section id="ai-summary" aria-live="polite" hidden></section>
-    <ul id="results" aria-live="polite"></ul>
+
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="Previous results" aria-controls="results" hidden>&#8249;</button>
+      <button type="button" id="next" aria-label="Next results" aria-controls="results" hidden>&#8250;</button>
+    </div>
+    <ul id="results" aria-live="polite" aria-label="Search results" tabindex="0"></ul>
 
     <section id="summary-fallback" hidden>
       <p>No results found. Please try a different keyword.</p>
