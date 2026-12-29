@@ -13,6 +13,8 @@
   const $nav = document.querySelector('nav');
   const $modes = document.querySelector('#mode-toggle');
   const $summary = document.querySelector('#ai-summary');
+  const $prev = document.querySelector('#prev');
+  const $next = document.querySelector('#next');
 
   let docs = [];
   let source = 'all';
@@ -141,6 +143,19 @@
     $fallback.hidden = !text;
   }
 
+  function updateArrows() {
+    const max = $results.scrollWidth - $results.clientWidth;
+    $prev.hidden = $next.hidden = max <= 1;
+    $prev.disabled = $results.scrollLeft <= 1;
+    $next.disabled = $results.scrollLeft >= max - 1;
+  }
+
+  const slide = (dir) =>
+    $results.scrollBy({
+      left: dir * $results.clientWidth * 0.85,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    });
+  
   function render() {
     const query = $q.value.trim();
     const terms = toTerms(query);
@@ -148,6 +163,8 @@
       (d) => source === 'all' || norm(d.category) === source
     );
     $results.replaceChildren(...matches.map((d) => renderItem(d, terms)));
+    $results.scrollLeft = 0;
+    updateArrows();
 
     let message = '';
     if (!matches.length) {
@@ -288,6 +305,14 @@
       $q.addEventListener('input', render);
       onSelect($modes, '.mode-btn', (set) => { mode = set.mode; });
       onSelect($nav, '.source-btn', (set) => { source = set.source; });
+      $prev.addEventListener('click', () => slide(-1));
+      $next.addEventListener('click', () => slide(1));
+      $results.addEventListener('scroll', updateArrows, { passive: true });
+      window.addEventListener('resize', updateArrows);
+      document.querySelector('#ask-ai').addEventListener('click', () => {
+        $modes.querySelector('[data-mode="ai"]').click();
+        $q.focus();
+      });
       render();
     })
     .catch((err) => {
