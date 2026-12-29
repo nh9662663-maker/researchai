@@ -38,7 +38,7 @@ button { font: inherit; cursor: pointer; color: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .hero::before {
-  content: "GROUP7" / "";
+  content: "DOCS" / "";
   position: absolute;
   z-index: -1;
   inset: 0 0 auto;
